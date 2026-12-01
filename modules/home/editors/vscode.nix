@@ -161,6 +161,9 @@ in {
           # python
           ms-python.python
           #github.copilot
+
+          # AI assistance
+          rooveterinaryinc.roo-cline
         ])
         ++ hyprlangExts
         ++ hyprlsExts

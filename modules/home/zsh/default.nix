@@ -12,7 +12,14 @@
   programs.zsh = {
     enable = true;
     dotDir = config.home.homeDirectory;
-    autosuggestion.enable = true;
+    autosuggestion = {
+      enable = true;
+      highlight = "fg=#a6adc8";
+      strategy = [
+        "history"
+        "completion"
+      ];
+    };
     syntaxHighlighting = {
       enable = true;
       highlighters = ["main" "brackets" "pattern" "regexp" "root" "line"];
