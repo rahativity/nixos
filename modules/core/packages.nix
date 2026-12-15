@@ -94,12 +94,12 @@ in
       waypaper # Change wallpaper
       wget # Tool For Fetching Files With Links
       python3 # Python 3 programming language
-      telegram-desktop # Telegram messaging client
+      #telegram-desktop # Telegram messaging client
       nautilus # GNOME file manager
       freerdp # Remote Desktop Protocol (RDP) client
       kdePackages.krdc # KDE Remote Desktop Client (VNC and RDP)
       kdePackages.okular # Universal document and PDF viewer
-      localsend # Local network file sharing tool
+      #localsend # Local network file sharing tool
       gcc # GNU Compiler Collection (C/C++)
       gdb # GNU Project Debugger
       cmake # Cross-platform build system generator
