@@ -3,21 +3,18 @@
   pkgs,
   host,
   ...
-}:
-let
+}: let
   vars = import ../../hosts/${host}/variables.nix;
   inherit (vars) barChoice;
   # Noctalia-specific packages
   noctaliaPkgs =
-    if barChoice == "noctalia" then
-      with pkgs;
-      [
+    if barChoice == "noctalia"
+    then
+      with pkgs; [
         matugen # color palette generator needed for noctalia-shell
       ]
-    else
-      [ ];
-in
-{
+    else [];
+in {
   programs = {
     neovim = {
       enable = true;
@@ -41,10 +38,9 @@ in
   };
 
   nixpkgs.config.allowUnfree = true;
-  nixpkgs.config.permittedInsecurePackages = [ "openssl-1.1.1w" ];
+  nixpkgs.config.permittedInsecurePackages = ["openssl-1.1.1w"];
 
-  environment.systemPackages =
-    with pkgs;
+  environment.systemPackages = with pkgs;
     [
       awww
       inputs.synfetch.packages.${pkgs.stdenv.hostPlatform.system}.default
@@ -94,12 +90,12 @@ in
       waypaper # Change wallpaper
       wget # Tool For Fetching Files With Links
       python3 # Python 3 programming language
-      #telegram-desktop # Telegram messaging client
+      telegram-desktop # Telegram messaging client
       nautilus # GNOME file manager
       freerdp # Remote Desktop Protocol (RDP) client
       kdePackages.krdc # KDE Remote Desktop Client (VNC and RDP)
       kdePackages.okular # Universal document and PDF viewer
-      #localsend # Local network file sharing tool
+      localsend # Local network file sharing tool
       gcc # GNU Compiler Collection (C/C++)
       gdb # GNU Project Debugger
       cmake # Cross-platform build system generator

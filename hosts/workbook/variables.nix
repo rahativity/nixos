@@ -24,9 +24,6 @@
   zed-editorEnable = false;
   vscodiumEnable = false; # Open-source build of VSCode without telemetry
   antigravityEnable = true; # Google port of vscodium
-  aiSkillsEnable = true; # Academic & research AI skills for Copilot & Antigravity
-  eccMinimalEnable = true; # Everything Claude Code (ECC) Minimal profile for Antigravity
-  academicToolsEnable = false; # Optional full TeX Live / Pandoc in user closure (prefer nix-shell skills/shell.nix)
   # Note: This is evil-helix with VIM keybindings by default
   helixEnable = false;
   #To install: Enable here, zcli rebuild, then run zcli doom install
@@ -48,12 +45,12 @@
   # You can configure multiple monitors.
   # Inside the quotes, create a new line for each monitor.
 
-  extraMonitorSettings = "monitor = eDP-1, 1920x1200@60, 0x0, 1.20";
+  extraMonitorSettings = "monitor = , preferred, auto, 1";
 
   # Bar/Shell Settings
   # Choose between noctalia or waybar
   barChoice = "noctalia"; # Set Bar Choice
-  #barChoice = "waybar"; # Set Bar Choice
+  # barChoice = "waybar"; # Set Bar Choice
 
   # Waybar Settings (used when barChoice = "waybar")
   clock24h = false;
@@ -70,30 +67,30 @@
   # Uncomment and adjust the .desktop IDs to set per-host defaults.
   mimeDefaultApps = {
     #   # PDFs
-    "application/pdf" = [ "okular.desktop" ]; # change to your preferred reader
-    "application/x-pdf" = [ "okular.desktop" ]; # legacy alias
+    "application/pdf" = ["okular.desktop"]; # change to your preferred reader
+    "application/x-pdf" = ["okular.desktop"]; # legacy alias
 
     # Web browser
-    "x-scheme-handler/http" = [ "zen-beta.desktop" ]; # or brave-browser.desktop, firefox.desktop, etc.
-    "x-scheme-handler/https" = [ "zen-beta.desktop" ];
-    "text/html" = [ "zen-beta.desktop" ];
+    "x-scheme-handler/http" = ["zen-beta.desktop"]; # or brave-browser.desktop, firefox.desktop, etc.
+    "x-scheme-handler/https" = ["zen-beta.desktop"];
+    "text/html" = ["zen-beta.desktop"];
 
     # Text files
-    "text/plain" = [ "nvim.desktop" ]; # or code.desktop, org.gnome.TextEditor.desktop
+    "text/plain" = ["nvim.desktop"]; # or code.desktop, org.gnome.TextEditor.desktop
 
     # Images and video
-    "image/png" = [ "qimgv.desktop" ]; # or org.gnome.eog.desktop
-    "image/jpeg" = [ "qimgv.desktop" ];
-    "image/jpg" = [ "qimgv.desktop" ];
-    "image/gif" = [ "qimgv.desktop" ];
-    "image/webp" = [ "qimgv.desktop" ];
-    "video/mp4" = [ "mpv.desktop" ]; # or vlc.desktop
+    "image/png" = ["qimgv.desktop"]; # or org.gnome.eog.desktop
+    "image/jpeg" = ["qimgv.desktop"];
+    "image/jpg" = ["qimgv.desktop"];
+    "image/gif" = ["qimgv.desktop"];
+    "image/webp" = ["qimgv.desktop"];
+    "video/mp4" = ["mpv.desktop"]; # or vlc.desktop
 
     # Archives
-    "application/zip" = [ "org.gnome.FileRoller.desktop" ]; # or xarchiver.desktop, peazip.desktop
+    "application/zip" = ["org.gnome.FileRoller.desktop"]; # or xarchiver.desktop, peazip.desktop
 
     # Folders (file manager)
-    "inode/directory" = [ "org.gnome.Nautilus.desktop" ]; # or org.gnome.Nautilus.desktop, org.kde.dolphin.desktop
+    "inode/directory" = ["org.gnome.Nautilus.desktop"]; # or org.gnome.Nautilus.desktop, org.kde.dolphin.desktop
   };
 
   keyboardLayout = "us";
@@ -106,7 +103,7 @@
   nvidiaID = "PCI:0:2:0";
 
   # Enable NFS
-  enableNFS = false;
+  enableNFS = true;
 
   # Enable Printing Support
   printEnable = false;
