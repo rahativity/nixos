@@ -12,6 +12,7 @@ in {
     # base16Scheme = "gruvbox-dark-medium";
 
     targets.kmscon.enable = false;
+    targets.console.enable = false;
     # base16Scheme = {
     #   base00 = "282828";
     #   base01 = "3c3836";

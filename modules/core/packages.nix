@@ -21,6 +21,10 @@ in {
       defaultEditor = true;
     };
     kdeconnect.enable = true; # KDE Connect For Phone Integration
+    localsend = {
+      enable = true;
+      openFirewall = true;
+    };
     firefox.enable = false; # Firefox is not installed by default
     hyprland = {
       enable = true; # set this so desktop file is created
@@ -95,7 +99,6 @@ in {
       freerdp # Remote Desktop Protocol (RDP) client
       kdePackages.krdc # KDE Remote Desktop Client (VNC and RDP)
       kdePackages.okular # Universal document and PDF viewer
-      localsend # Local network file sharing tool
       gcc # GNU Compiler Collection (C/C++)
       gdb # GNU Project Debugger
       cmake # Cross-platform build system generator
